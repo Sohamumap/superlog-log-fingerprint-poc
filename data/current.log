@@ -1,0 +1,900 @@
+2026-12-16T10:31:00Z INFO checkout completed order_42732 in 122ms
+2026-12-16T10:57:00Z INFO checkout completed order_93228 in 42ms
+2026-12-16T10:01:00Z INFO checkout completed order_58048 in 219ms
+2026-12-16T10:07:00Z INFO checkout completed order_31144 in 206ms
+2026-12-16T10:08:00Z INFO checkout completed order_58937 in 69ms
+2026-12-16T10:38:00Z INFO checkout completed order_70447 in 247ms
+2026-12-16T10:23:00Z INFO checkout completed order_53158 in 150ms
+2026-12-16T11:04:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 5s
+2026-12-16T10:46:00Z INFO checkout completed order_27913 in 42ms
+2026-12-16T10:55:00Z INFO checkout completed order_28499 in 76ms
+2026-12-16T10:00:00Z INFO checkout completed order_51612 in 250ms
+2026-12-16T10:33:00Z WARN payment provider retry 3 for order_40184
+2026-12-16T11:32:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 30s
+2026-12-16T10:06:00Z INFO checkout completed order_99332 in 173ms
+2026-12-16T10:46:00Z INFO checkout completed order_58822 in 41ms
+2026-12-16T10:15:00Z INFO checkout completed order_98772 in 239ms
+2026-12-16T10:45:00Z INFO checkout completed order_21277 in 130ms
+2026-12-16T10:23:00Z INFO checkout completed order_50020 in 232ms
+2026-12-16T10:36:00Z INFO checkout completed order_84858 in 255ms
+2026-12-16T10:27:00Z WARN payment provider retry 2 for order_99478
+2026-12-16T10:10:00Z WARN payment provider retry 2 for order_27541
+2026-12-16T10:42:00Z WARN cache miss for key 'cart:0d9024a4-5672-4d76-9e12-1b44f7976d4a'
+2026-12-16T10:22:00Z INFO checkout completed order_80603 in 118ms
+2026-12-16T11:51:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 5s
+2026-12-16T10:27:00Z INFO checkout completed order_28323 in 192ms
+2026-12-16T10:19:00Z INFO checkout completed order_50435 in 169ms
+2026-12-16T10:55:00Z INFO checkout completed order_31244 in 54ms
+2026-12-16T10:15:00Z INFO checkout completed order_99269 in 96ms
+2026-12-16T10:44:00Z INFO checkout completed order_23745 in 50ms
+2026-12-16T10:54:00Z WARN cache miss for key 'cart:0fcb6dcd-820b-461d-bdf8-8d6d52d76d47'
+2026-12-16T10:51:00Z WARN cache miss for key 'cart:21681947-4ef5-47ed-a6eb-8c1ea8fb3657'
+2026-12-16T10:42:00Z INFO checkout completed order_83235 in 250ms
+2026-12-16T10:48:00Z INFO checkout completed order_73638 in 82ms
+2026-12-16T10:04:00Z INFO checkout completed order_75536 in 174ms
+2026-12-16T10:54:00Z INFO checkout completed order_62497 in 220ms
+2026-12-16T10:32:00Z INFO checkout completed order_43584 in 227ms
+2026-12-16T10:36:00Z INFO checkout completed order_69543 in 68ms
+2026-12-16T10:09:00Z INFO checkout completed order_34596 in 300ms
+2026-12-16T10:43:00Z WARN cache miss for key 'cart:24e1d8c0-b38f-46da-a415-4b76c9591093'
+2026-12-16T10:26:00Z INFO checkout completed order_61594 in 153ms
+2026-12-16T10:16:00Z INFO checkout completed order_97025 in 192ms
+2026-12-16T10:06:00Z INFO checkout completed order_94555 in 290ms
+2026-12-16T10:45:00Z INFO checkout completed order_78259 in 170ms
+2026-12-16T10:42:00Z INFO checkout completed order_13870 in 140ms
+2026-12-16T10:43:00Z INFO checkout completed order_32590 in 118ms
+2026-12-16T10:03:00Z INFO checkout completed order_87409 in 131ms
+2026-12-16T10:55:00Z INFO checkout completed order_13550 in 288ms
+2026-12-16T10:30:00Z INFO checkout completed order_35010 in 151ms
+2026-12-16T10:15:00Z INFO checkout completed order_92511 in 233ms
+2026-12-16T10:19:00Z INFO checkout completed order_42574 in 234ms
+2026-12-16T10:36:00Z INFO checkout completed order_12028 in 92ms
+2026-12-16T10:49:00Z INFO checkout completed order_51255 in 62ms
+2026-12-16T10:43:00Z INFO checkout completed order_86653 in 153ms
+2026-12-16T10:19:00Z INFO checkout completed order_74101 in 48ms
+2026-12-16T10:53:00Z INFO checkout completed order_41481 in 121ms
+2026-12-16T10:47:00Z WARN payment provider retry 3 for order_12166
+2026-12-16T10:12:00Z INFO checkout completed order_18639 in 199ms
+2026-12-16T10:27:00Z INFO checkout completed order_35963 in 195ms
+2026-12-16T10:20:00Z INFO checkout completed order_36779 in 258ms
+2026-12-16T10:11:00Z INFO checkout completed order_24371 in 192ms
+2026-12-16T10:50:00Z INFO checkout completed order_10364 in 197ms
+2026-12-16T10:46:00Z INFO checkout completed order_71310 in 209ms
+2026-12-16T10:50:00Z INFO checkout completed order_49945 in 42ms
+2026-12-16T10:51:00Z INFO checkout completed order_37659 in 121ms
+2026-12-16T10:34:00Z WARN cache miss for key 'cart:aeeb2a95-0d52-4a24-841c-923c556b6429'
+2026-12-16T10:27:00Z INFO checkout completed order_74008 in 137ms
+2026-12-16T10:59:00Z INFO checkout completed order_46244 in 130ms
+2026-12-16T10:44:00Z WARN payment provider retry 2 for order_65183
+2026-12-16T10:59:00Z INFO checkout completed order_94005 in 219ms
+2026-12-16T10:19:00Z INFO checkout completed order_80312 in 199ms
+2026-12-16T10:41:00Z INFO checkout completed order_52204 in 43ms
+2026-12-16T10:42:00Z INFO checkout completed order_17248 in 255ms
+2026-12-16T11:48:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 27s
+2026-12-16T10:14:00Z INFO checkout completed order_43225 in 88ms
+2026-12-16T10:00:00Z INFO checkout completed order_33459 in 154ms
+2026-12-16T10:12:00Z INFO checkout completed order_45345 in 105ms
+2026-12-16T10:45:00Z WARN cache miss for key 'cart:d1743723-d453-4a39-b248-c938163d6a15'
+2026-12-16T10:08:00Z INFO checkout completed order_68089 in 245ms
+2026-12-16T10:49:00Z WARN payment provider retry 3 for order_89278
+2026-12-16T10:54:00Z WARN cache miss for key 'cart:2104c75a-0a13-4e2c-82a7-8b1a340add8a'
+2026-12-16T10:33:00Z INFO checkout completed order_10789 in 135ms
+2026-12-16T11:35:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 25s
+2026-12-16T10:55:00Z INFO checkout completed order_75946 in 299ms
+2026-12-16T10:03:00Z INFO checkout completed order_32541 in 210ms
+2026-12-16T10:01:00Z INFO checkout completed order_82902 in 142ms
+2026-12-16T10:57:00Z WARN cache miss for key 'cart:24925ba3-5cc9-4b5f-8e05-23d06ce00ba8'
+2026-12-16T10:26:00Z INFO checkout completed order_89266 in 193ms
+2026-12-16T10:51:00Z INFO checkout completed order_67609 in 108ms
+2026-12-16T10:16:00Z INFO checkout completed order_49710 in 67ms
+2026-12-16T10:48:00Z INFO checkout completed order_77808 in 116ms
+2026-12-16T10:12:00Z INFO checkout completed order_89023 in 184ms
+2026-12-16T10:58:00Z INFO checkout completed order_41442 in 296ms
+2026-12-16T10:37:00Z WARN payment provider retry 3 for order_99832
+2026-12-16T10:36:00Z INFO checkout completed order_52408 in 58ms
+2026-12-16T10:25:00Z INFO checkout completed order_14317 in 207ms
+2026-12-16T10:15:00Z WARN cache miss for key 'cart:2ec96d70-fbb9-44c3-895a-a341a5f85062'
+2026-12-16T10:08:00Z INFO checkout completed order_13626 in 52ms
+2026-12-16T10:59:00Z INFO checkout completed order_90283 in 175ms
+2026-12-16T10:08:00Z WARN payment provider retry 3 for order_60375
+2026-12-16T10:03:00Z INFO checkout completed order_27956 in 76ms
+2026-12-16T10:26:00Z WARN cache miss for key 'cart:c0a5a8db-fa10-442a-8c58-37b0c232ff31'
+2026-12-16T10:31:00Z INFO checkout completed order_62643 in 265ms
+2026-12-16T10:44:00Z INFO checkout completed order_14471 in 88ms
+2026-12-16T10:29:00Z INFO checkout completed order_49312 in 101ms
+2026-12-16T10:46:00Z INFO checkout completed order_30641 in 193ms
+2026-12-16T10:52:00Z INFO checkout completed order_59678 in 247ms
+2026-12-16T10:23:00Z INFO checkout completed order_73780 in 145ms
+2026-12-16T10:38:00Z INFO checkout completed order_54209 in 90ms
+2026-12-16T10:49:00Z WARN payment provider retry 1 for order_13718
+2026-12-16T10:39:00Z INFO checkout completed order_27582 in 102ms
+2026-12-16T10:51:00Z INFO checkout completed order_83842 in 218ms
+2026-12-16T10:36:00Z INFO checkout completed order_35613 in 280ms
+2026-12-16T10:39:00Z INFO checkout completed order_58708 in 62ms
+2026-12-16T10:10:00Z INFO checkout completed order_58101 in 214ms
+2026-12-16T10:03:00Z INFO checkout completed order_38842 in 242ms
+2026-12-16T10:51:00Z INFO checkout completed order_87606 in 272ms
+2026-12-16T10:22:00Z INFO checkout completed order_61207 in 236ms
+2026-12-16T10:52:00Z INFO checkout completed order_99257 in 142ms
+2026-12-16T10:35:00Z INFO checkout completed order_57570 in 98ms
+2026-12-16T10:03:00Z INFO checkout completed order_62372 in 269ms
+2026-12-16T10:56:00Z INFO checkout completed order_63735 in 113ms
+2026-12-16T10:02:00Z WARN payment provider retry 3 for order_32960
+2026-12-16T10:23:00Z INFO checkout completed order_15470 in 47ms
+2026-12-16T10:43:00Z INFO checkout completed order_16704 in 197ms
+2026-12-16T10:05:00Z INFO checkout completed order_15235 in 265ms
+2026-12-16T10:53:00Z INFO checkout completed order_89702 in 164ms
+2026-12-16T10:22:00Z INFO checkout completed order_41277 in 237ms
+2026-12-16T10:22:00Z WARN payment provider retry 3 for order_31449
+2026-12-16T10:59:00Z WARN cache miss for key 'cart:5d341be5-90b6-47fb-bd4f-1c35849e53cf'
+2026-12-16T10:02:00Z INFO checkout completed order_98502 in 164ms
+2026-12-16T10:53:00Z INFO checkout completed order_75046 in 79ms
+2026-12-16T10:05:00Z INFO checkout completed order_51030 in 236ms
+2026-12-16T10:16:00Z INFO checkout completed order_45258 in 75ms
+2026-12-16T10:02:00Z INFO checkout completed order_79756 in 196ms
+2026-12-16T10:02:00Z INFO checkout completed order_38167 in 129ms
+2026-12-16T10:21:00Z INFO checkout completed order_10649 in 285ms
+2026-12-16T10:22:00Z INFO checkout completed order_35120 in 270ms
+2026-12-16T10:05:00Z INFO checkout completed order_78835 in 292ms
+2026-12-16T10:38:00Z INFO checkout completed order_96302 in 192ms
+2026-12-16T10:56:00Z INFO checkout completed order_81898 in 89ms
+2026-12-16T10:22:00Z WARN payment provider retry 2 for order_96026
+2026-12-16T10:28:00Z INFO checkout completed order_71428 in 225ms
+2026-12-16T10:22:00Z INFO checkout completed order_61625 in 278ms
+2026-12-16T10:47:00Z WARN payment provider retry 1 for order_90361
+2026-12-16T10:23:00Z INFO checkout completed order_32242 in 86ms
+2026-12-16T10:43:00Z INFO checkout completed order_55964 in 70ms
+2026-12-16T10:33:00Z INFO checkout completed order_77799 in 260ms
+2026-12-16T10:03:00Z INFO checkout completed order_91287 in 162ms
+2026-12-16T10:37:00Z INFO checkout completed order_31263 in 292ms
+2026-12-16T10:05:00Z INFO checkout completed order_42091 in 115ms
+2026-12-16T10:36:00Z INFO checkout completed order_25035 in 221ms
+2026-12-16T10:50:00Z INFO checkout completed order_75476 in 234ms
+2026-12-16T10:46:00Z INFO checkout completed order_51191 in 44ms
+2026-12-16T10:50:00Z INFO checkout completed order_92150 in 215ms
+2026-12-16T10:26:00Z INFO checkout completed order_94778 in 107ms
+2026-12-16T10:47:00Z INFO checkout completed order_71099 in 124ms
+2026-12-16T10:00:00Z INFO checkout completed order_13245 in 215ms
+2026-12-16T10:28:00Z INFO checkout completed order_49324 in 134ms
+2026-12-16T10:09:00Z INFO checkout completed order_73854 in 296ms
+2026-12-16T10:15:00Z INFO checkout completed order_22451 in 47ms
+2026-12-16T10:18:00Z INFO checkout completed order_10549 in 266ms
+2026-12-16T10:38:00Z INFO checkout completed order_67717 in 228ms
+2026-12-16T10:49:00Z WARN payment provider retry 2 for order_36368
+2026-12-16T10:11:00Z INFO checkout completed order_48204 in 98ms
+2026-12-16T10:02:00Z INFO checkout completed order_35748 in 300ms
+2026-12-16T10:54:00Z INFO checkout completed order_32983 in 93ms
+2026-12-16T10:36:00Z INFO checkout completed order_49637 in 126ms
+2026-12-16T10:36:00Z INFO checkout completed order_38996 in 112ms
+2026-12-16T10:36:00Z WARN cache miss for key 'cart:bf695f8b-8112-4d95-9584-edfc2894645c'
+2026-12-16T10:45:00Z INFO checkout completed order_74130 in 156ms
+2026-12-16T11:00:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 17s
+2026-12-16T10:43:00Z WARN cache miss for key 'cart:6bbde8bd-bde1-42d9-943d-58d1b8022c2f'
+2026-12-16T10:25:00Z INFO checkout completed order_78919 in 252ms
+2026-12-16T10:45:00Z WARN payment provider retry 2 for order_18854
+2026-12-16T10:58:00Z INFO checkout completed order_21495 in 143ms
+2026-12-16T10:05:00Z WARN payment provider retry 2 for order_51749
+2026-12-16T10:42:00Z INFO checkout completed order_88848 in 209ms
+2026-12-16T10:47:00Z INFO checkout completed order_87276 in 183ms
+2026-12-16T10:58:00Z INFO checkout completed order_16489 in 247ms
+2026-12-16T10:16:00Z INFO checkout completed order_56445 in 138ms
+2026-12-16T11:58:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 5s
+2026-12-16T11:39:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 24s
+2026-12-16T10:05:00Z INFO checkout completed order_91373 in 57ms
+2026-12-16T10:46:00Z INFO checkout completed order_34110 in 260ms
+2026-12-16T10:56:00Z INFO checkout completed order_48102 in 242ms
+2026-12-16T10:32:00Z WARN payment provider retry 2 for order_37431
+2026-12-16T10:52:00Z INFO checkout completed order_57412 in 256ms
+2026-12-16T10:39:00Z WARN payment provider retry 2 for order_18822
+2026-12-16T10:40:00Z WARN payment provider retry 2 for order_21733
+2026-12-16T10:53:00Z INFO checkout completed order_43233 in 162ms
+2026-12-16T10:52:00Z INFO checkout completed order_77057 in 146ms
+2026-12-16T10:50:00Z INFO checkout completed order_84764 in 147ms
+2026-12-16T10:59:00Z WARN cache miss for key 'cart:ecbf832e-fdad-44e2-a394-b0f6246b7bbf'
+2026-12-16T10:14:00Z INFO checkout completed order_90064 in 78ms
+2026-12-16T10:19:00Z INFO checkout completed order_75493 in 203ms
+2026-12-16T10:37:00Z INFO checkout completed order_15757 in 265ms
+2026-12-16T10:43:00Z INFO checkout completed order_80836 in 115ms
+2026-12-16T10:09:00Z INFO checkout completed order_27775 in 145ms
+2026-12-16T10:24:00Z INFO checkout completed order_30445 in 189ms
+2026-12-16T10:39:00Z INFO checkout completed order_58598 in 214ms
+2026-12-16T10:50:00Z INFO checkout completed order_13469 in 95ms
+2026-12-16T10:40:00Z INFO checkout completed order_84943 in 90ms
+2026-12-16T10:16:00Z INFO checkout completed order_66858 in 163ms
+2026-12-16T10:13:00Z INFO checkout completed order_85920 in 66ms
+2026-12-16T10:08:00Z WARN payment provider retry 1 for order_24565
+2026-12-16T10:10:00Z INFO checkout completed order_94511 in 130ms
+2026-12-16T10:53:00Z INFO checkout completed order_24584 in 197ms
+2026-12-16T10:56:00Z INFO checkout completed order_28597 in 163ms
+2026-12-16T10:43:00Z INFO checkout completed order_53392 in 74ms
+2026-12-16T10:31:00Z INFO checkout completed order_94278 in 53ms
+2026-12-16T10:36:00Z WARN payment provider retry 3 for order_17047
+2026-12-16T10:19:00Z INFO checkout completed order_27160 in 62ms
+2026-12-16T10:40:00Z WARN payment provider retry 1 for order_68572
+2026-12-16T10:23:00Z INFO checkout completed order_56257 in 150ms
+2026-12-16T10:36:00Z WARN cache miss for key 'cart:6d763ca6-5f97-460a-86e6-de29b83d4234'
+2026-12-16T10:40:00Z INFO checkout completed order_30499 in 188ms
+2026-12-16T11:49:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 26s
+2026-12-16T10:21:00Z INFO checkout completed order_21531 in 178ms
+2026-12-16T10:57:00Z WARN payment provider retry 1 for order_69645
+2026-12-16T10:22:00Z WARN cache miss for key 'cart:8fdf320c-dcdc-4528-8058-76ec109592f6'
+2026-12-16T10:56:00Z INFO checkout completed order_34669 in 255ms
+2026-12-16T10:08:00Z INFO checkout completed order_43150 in 44ms
+2026-12-16T10:46:00Z INFO checkout completed order_19488 in 179ms
+2026-12-16T10:04:00Z INFO checkout completed order_34934 in 80ms
+2026-12-16T10:57:00Z INFO checkout completed order_28334 in 142ms
+2026-12-16T10:58:00Z INFO checkout completed order_49676 in 117ms
+2026-12-16T10:20:00Z INFO checkout completed order_31217 in 293ms
+2026-12-16T10:50:00Z INFO checkout completed order_81181 in 204ms
+2026-12-16T10:00:00Z WARN payment provider retry 1 for order_36796
+2026-12-16T10:55:00Z INFO checkout completed order_97761 in 234ms
+2026-12-16T10:47:00Z WARN cache miss for key 'cart:a5713b63-9246-466c-a52f-b43a8d817b35'
+2026-12-16T10:02:00Z INFO checkout completed order_61408 in 128ms
+2026-12-16T10:07:00Z INFO checkout completed order_38353 in 61ms
+2026-12-16T10:23:00Z INFO checkout completed order_46907 in 161ms
+2026-12-16T10:36:00Z INFO checkout completed order_67850 in 242ms
+2026-12-16T10:34:00Z INFO checkout completed order_44115 in 167ms
+2026-12-16T10:00:00Z INFO checkout completed order_84783 in 172ms
+2026-12-16T10:26:00Z WARN payment provider retry 1 for order_97387
+2026-12-16T10:12:00Z INFO checkout completed order_73536 in 183ms
+2026-12-16T10:25:00Z WARN cache miss for key 'cart:6591393b-d7c6-4c24-8f7d-c7318a019f44'
+2026-12-16T10:26:00Z INFO checkout completed order_59075 in 296ms
+2026-12-16T10:37:00Z INFO checkout completed order_49011 in 236ms
+2026-12-16T10:50:00Z WARN cache miss for key 'cart:62b2c84f-b182-441b-91bd-daaa14f6c7fa'
+2026-12-16T10:46:00Z INFO checkout completed order_74092 in 62ms
+2026-12-16T10:58:00Z INFO checkout completed order_49905 in 243ms
+2026-12-16T10:13:00Z WARN payment provider retry 1 for order_69996
+2026-12-16T10:47:00Z WARN cache miss for key 'cart:88e33103-4bc3-424d-9d8f-52dbdb1c7b93'
+2026-12-16T10:31:00Z INFO checkout completed order_62100 in 116ms
+2026-12-16T10:53:00Z INFO checkout completed order_22910 in 47ms
+2026-12-16T10:05:00Z INFO checkout completed order_81135 in 205ms
+2026-12-16T10:07:00Z INFO checkout completed order_19667 in 172ms
+2026-12-16T10:47:00Z INFO checkout completed order_36246 in 245ms
+2026-12-16T10:41:00Z INFO checkout completed order_42242 in 80ms
+2026-12-16T10:35:00Z INFO checkout completed order_70051 in 155ms
+2026-12-16T10:17:00Z INFO checkout completed order_60388 in 179ms
+2026-12-16T10:26:00Z INFO checkout completed order_66487 in 171ms
+2026-12-16T10:09:00Z INFO checkout completed order_17427 in 108ms
+2026-12-16T11:02:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 12s
+2026-12-16T10:09:00Z INFO checkout completed order_55130 in 111ms
+2026-12-16T10:16:00Z INFO checkout completed order_68937 in 46ms
+2026-12-16T10:44:00Z INFO checkout completed order_83206 in 206ms
+2026-12-16T10:18:00Z INFO checkout completed order_74214 in 218ms
+2026-12-16T10:02:00Z INFO checkout completed order_51753 in 147ms
+2026-12-16T10:17:00Z INFO checkout completed order_92662 in 105ms
+2026-12-16T10:43:00Z INFO checkout completed order_27163 in 173ms
+2026-12-16T10:38:00Z INFO checkout completed order_25925 in 114ms
+2026-12-16T10:00:00Z WARN payment provider retry 3 for order_92600
+2026-12-16T10:30:00Z WARN payment provider retry 3 for order_27529
+2026-12-16T10:57:00Z INFO checkout completed order_92421 in 90ms
+2026-12-16T11:51:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 22s
+2026-12-16T10:50:00Z INFO checkout completed order_92227 in 47ms
+2026-12-16T10:11:00Z INFO checkout completed order_29692 in 188ms
+2026-12-16T10:04:00Z INFO checkout completed order_79304 in 226ms
+2026-12-16T10:52:00Z INFO checkout completed order_76699 in 255ms
+2026-12-16T10:49:00Z INFO checkout completed order_40351 in 204ms
+2026-12-16T10:49:00Z INFO checkout completed order_81340 in 53ms
+2026-12-16T10:51:00Z INFO checkout completed order_17865 in 209ms
+2026-12-16T10:20:00Z INFO checkout completed order_53822 in 137ms
+2026-12-16T10:25:00Z INFO checkout completed order_15242 in 122ms
+2026-12-16T10:45:00Z INFO checkout completed order_68003 in 232ms
+2026-12-16T10:12:00Z INFO checkout completed order_91358 in 204ms
+2026-12-16T10:45:00Z INFO checkout completed order_86516 in 112ms
+2026-12-16T10:19:00Z INFO checkout completed order_72384 in 298ms
+2026-12-16T10:07:00Z INFO checkout completed order_15087 in 220ms
+2026-12-16T10:45:00Z INFO checkout completed order_27021 in 87ms
+2026-12-16T10:36:00Z INFO checkout completed order_71394 in 238ms
+2026-12-16T10:38:00Z INFO checkout completed order_76872 in 148ms
+2026-12-16T10:49:00Z WARN payment provider retry 2 for order_73703
+2026-12-16T10:29:00Z INFO checkout completed order_29114 in 211ms
+2026-12-16T10:05:00Z INFO checkout completed order_19626 in 214ms
+2026-12-16T10:32:00Z INFO checkout completed order_54873 in 234ms
+2026-12-16T10:09:00Z INFO checkout completed order_60735 in 237ms
+2026-12-16T10:32:00Z WARN cache miss for key 'cart:7000633b-7871-4ab1-b8f5-0a87fddd414f'
+2026-12-16T10:39:00Z INFO checkout completed order_60548 in 50ms
+2026-12-16T10:54:00Z INFO checkout completed order_63480 in 77ms
+2026-12-16T10:01:00Z INFO checkout completed order_96182 in 114ms
+2026-12-16T11:09:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 19s
+2026-12-16T10:51:00Z INFO checkout completed order_97213 in 158ms
+2026-12-16T10:49:00Z INFO checkout completed order_94843 in 198ms
+2026-12-16T11:39:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 21s
+2026-12-16T10:00:00Z INFO checkout completed order_53975 in 287ms
+2026-12-16T10:21:00Z INFO checkout completed order_17923 in 212ms
+2026-12-16T10:44:00Z INFO checkout completed order_40049 in 84ms
+2026-12-16T10:07:00Z INFO checkout completed order_96179 in 147ms
+2026-12-16T10:27:00Z INFO checkout completed order_98227 in 105ms
+2026-12-16T10:51:00Z INFO checkout completed order_40777 in 218ms
+2026-12-16T10:06:00Z INFO checkout completed order_56627 in 207ms
+2026-12-16T10:24:00Z INFO checkout completed order_71938 in 176ms
+2026-12-16T10:45:00Z WARN payment provider retry 1 for order_39227
+2026-12-16T10:31:00Z INFO checkout completed order_65440 in 295ms
+2026-12-16T10:08:00Z INFO checkout completed order_43205 in 253ms
+2026-12-16T10:11:00Z INFO checkout completed order_75255 in 176ms
+2026-12-16T10:34:00Z WARN payment provider retry 2 for order_13618
+2026-12-16T10:51:00Z INFO checkout completed order_94601 in 245ms
+2026-12-16T10:56:00Z WARN payment provider retry 2 for order_73508
+2026-12-16T10:19:00Z INFO checkout completed order_81389 in 180ms
+2026-12-16T10:52:00Z INFO checkout completed order_89140 in 220ms
+2026-12-16T10:52:00Z INFO checkout completed order_49794 in 215ms
+2026-12-16T10:18:00Z INFO checkout completed order_40496 in 203ms
+2026-12-16T10:52:00Z INFO checkout completed order_96745 in 275ms
+2026-12-16T10:55:00Z INFO checkout completed order_36115 in 258ms
+2026-12-16T10:59:00Z INFO checkout completed order_70846 in 290ms
+2026-12-16T10:33:00Z INFO checkout completed order_36848 in 126ms
+2026-12-16T10:13:00Z INFO checkout completed order_52145 in 207ms
+2026-12-16T10:17:00Z INFO checkout completed order_50554 in 283ms
+2026-12-16T11:01:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 20s
+2026-12-16T10:12:00Z INFO checkout completed order_71212 in 185ms
+2026-12-16T10:57:00Z INFO checkout completed order_31556 in 233ms
+2026-12-16T10:33:00Z WARN cache miss for key 'cart:be330fa8-0d11-4dee-9ed9-01c8c7c436c3'
+2026-12-16T10:48:00Z INFO checkout completed order_89005 in 251ms
+2026-12-16T10:56:00Z INFO checkout completed order_36635 in 69ms
+2026-12-16T10:22:00Z WARN payment provider retry 1 for order_64776
+2026-12-16T10:47:00Z INFO checkout completed order_29571 in 130ms
+2026-12-16T10:34:00Z INFO checkout completed order_38004 in 82ms
+2026-12-16T10:34:00Z INFO checkout completed order_42276 in 246ms
+2026-12-16T10:53:00Z INFO checkout completed order_72358 in 121ms
+2026-12-16T10:45:00Z INFO checkout completed order_27772 in 258ms
+2026-12-16T10:43:00Z INFO checkout completed order_13201 in 97ms
+2026-12-16T10:52:00Z WARN payment provider retry 3 for order_67245
+2026-12-16T10:03:00Z INFO checkout completed order_99592 in 100ms
+2026-12-16T10:48:00Z INFO checkout completed order_21784 in 54ms
+2026-12-16T10:49:00Z INFO checkout completed order_91868 in 215ms
+2026-12-16T10:11:00Z INFO checkout completed order_11860 in 124ms
+2026-12-16T10:02:00Z INFO checkout completed order_67550 in 133ms
+2026-12-16T11:03:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 17s
+2026-12-16T10:36:00Z INFO checkout completed order_36023 in 250ms
+2026-12-16T10:49:00Z WARN payment provider retry 1 for order_54949
+2026-12-16T11:32:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 22s
+2026-12-16T11:56:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 17s
+2026-12-16T10:44:00Z INFO checkout completed order_68797 in 241ms
+2026-12-16T10:38:00Z INFO checkout completed order_86168 in 81ms
+2026-12-16T10:12:00Z INFO checkout completed order_45472 in 47ms
+2026-12-16T10:10:00Z INFO checkout completed order_57542 in 202ms
+2026-12-16T10:42:00Z INFO checkout completed order_73278 in 161ms
+2026-12-16T10:48:00Z INFO checkout completed order_31569 in 177ms
+2026-12-16T10:21:00Z INFO checkout completed order_62847 in 73ms
+2026-12-16T10:08:00Z INFO checkout completed order_62294 in 184ms
+2026-12-16T10:34:00Z WARN payment provider retry 2 for order_24489
+2026-12-16T10:52:00Z WARN payment provider retry 3 for order_45786
+2026-12-16T10:35:00Z INFO checkout completed order_50752 in 131ms
+2026-12-16T10:26:00Z INFO checkout completed order_81854 in 248ms
+2026-12-16T10:17:00Z INFO checkout completed order_11388 in 206ms
+2026-12-16T10:22:00Z INFO checkout completed order_62871 in 277ms
+2026-12-16T10:07:00Z INFO checkout completed order_65348 in 219ms
+2026-12-16T10:35:00Z INFO checkout completed order_42104 in 238ms
+2026-12-16T10:05:00Z INFO checkout completed order_38928 in 79ms
+2026-12-16T10:53:00Z INFO checkout completed order_95907 in 186ms
+2026-12-16T10:32:00Z WARN cache miss for key 'cart:c1877118-ded8-4c0f-a5c3-eb1b51018820'
+2026-12-16T10:35:00Z INFO checkout completed order_36667 in 105ms
+2026-12-16T10:23:00Z INFO checkout completed order_74064 in 161ms
+2026-12-16T10:54:00Z INFO checkout completed order_86317 in 72ms
+2026-12-16T10:17:00Z INFO checkout completed order_53602 in 117ms
+2026-12-16T10:20:00Z INFO checkout completed order_10807 in 273ms
+2026-12-16T10:56:00Z WARN payment provider retry 3 for order_80016
+2026-12-16T10:57:00Z INFO checkout completed order_32968 in 181ms
+2026-12-16T10:24:00Z WARN payment provider retry 3 for order_87169
+2026-12-16T10:35:00Z INFO checkout completed order_59436 in 269ms
+2026-12-16T10:13:00Z WARN cache miss for key 'cart:e7d8378c-b812-498f-b29e-049bec4e775b'
+2026-12-16T10:23:00Z INFO checkout completed order_54794 in 142ms
+2026-12-16T10:01:00Z INFO checkout completed order_43020 in 50ms
+2026-12-16T10:36:00Z INFO checkout completed order_72273 in 87ms
+2026-12-16T10:37:00Z INFO checkout completed order_33428 in 195ms
+2026-12-16T10:48:00Z WARN cache miss for key 'cart:352fdf14-74d5-45cb-89a3-f72a3b9a7452'
+2026-12-16T10:51:00Z INFO checkout completed order_75583 in 192ms
+2026-12-16T10:37:00Z INFO checkout completed order_40750 in 143ms
+2026-12-16T10:26:00Z INFO checkout completed order_30164 in 168ms
+2026-12-16T10:58:00Z INFO checkout completed order_52469 in 170ms
+2026-12-16T10:37:00Z INFO checkout completed order_40400 in 85ms
+2026-12-16T10:44:00Z INFO checkout completed order_87897 in 149ms
+2026-12-16T10:49:00Z WARN payment provider retry 3 for order_36964
+2026-12-16T10:04:00Z WARN payment provider retry 1 for order_52617
+2026-12-16T10:08:00Z INFO checkout completed order_65462 in 188ms
+2026-12-16T10:33:00Z INFO checkout completed order_44918 in 204ms
+2026-12-16T10:19:00Z INFO checkout completed order_29534 in 173ms
+2026-12-16T10:14:00Z INFO checkout completed order_95829 in 87ms
+2026-12-16T11:52:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 7s
+2026-12-16T10:41:00Z INFO checkout completed order_47483 in 168ms
+2026-12-16T10:15:00Z INFO checkout completed order_39215 in 62ms
+2026-12-16T10:54:00Z WARN cache miss for key 'cart:5c8e8750-6c76-4da7-9a92-e81ae5854f0e'
+2026-12-16T10:20:00Z INFO checkout completed order_99492 in 271ms
+2026-12-16T10:13:00Z INFO checkout completed order_32246 in 224ms
+2026-12-16T10:10:00Z INFO checkout completed order_84497 in 61ms
+2026-12-16T10:22:00Z INFO checkout completed order_89985 in 241ms
+2026-12-16T10:45:00Z INFO checkout completed order_67987 in 257ms
+2026-12-16T10:35:00Z INFO checkout completed order_72359 in 91ms
+2026-12-16T10:26:00Z INFO checkout completed order_50521 in 244ms
+2026-12-16T10:09:00Z INFO checkout completed order_11235 in 108ms
+2026-12-16T10:21:00Z INFO checkout completed order_19277 in 80ms
+2026-12-16T10:12:00Z INFO checkout completed order_70876 in 116ms
+2026-12-16T10:57:00Z WARN cache miss for key 'cart:daf3de57-763a-41f8-a47f-c3ff6c5a3d34'
+2026-12-16T10:22:00Z INFO checkout completed order_41796 in 266ms
+2026-12-16T10:40:00Z INFO checkout completed order_39906 in 245ms
+2026-12-16T10:56:00Z INFO checkout completed order_54389 in 72ms
+2026-12-16T10:53:00Z INFO checkout completed order_86538 in 111ms
+2026-12-16T10:40:00Z INFO checkout completed order_90319 in 211ms
+2026-12-16T10:50:00Z INFO checkout completed order_63360 in 56ms
+2026-12-16T10:19:00Z WARN payment provider retry 1 for order_57152
+2026-12-16T10:26:00Z INFO checkout completed order_54504 in 243ms
+2026-12-16T10:16:00Z INFO checkout completed order_70735 in 46ms
+2026-12-16T11:02:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 22s
+2026-12-16T10:16:00Z INFO checkout completed order_89439 in 227ms
+2026-12-16T10:54:00Z INFO checkout completed order_31261 in 240ms
+2026-12-16T10:38:00Z INFO checkout completed order_40360 in 260ms
+2026-12-16T10:23:00Z INFO checkout completed order_15472 in 191ms
+2026-12-16T10:30:00Z INFO checkout completed order_14147 in 58ms
+2026-12-16T10:51:00Z INFO checkout completed order_89043 in 97ms
+2026-12-16T10:05:00Z INFO checkout completed order_39929 in 213ms
+2026-12-16T10:19:00Z INFO checkout completed order_11966 in 239ms
+2026-12-16T10:08:00Z INFO checkout completed order_82238 in 229ms
+2026-12-16T10:02:00Z INFO checkout completed order_86036 in 91ms
+2026-12-16T10:47:00Z INFO checkout completed order_92326 in 271ms
+2026-12-16T10:59:00Z INFO checkout completed order_10127 in 97ms
+2026-12-16T10:04:00Z INFO checkout completed order_59114 in 123ms
+2026-12-16T10:23:00Z INFO checkout completed order_19841 in 199ms
+2026-12-16T10:50:00Z INFO checkout completed order_31151 in 241ms
+2026-12-16T10:08:00Z INFO checkout completed order_27898 in 289ms
+2026-12-16T10:22:00Z INFO checkout completed order_68933 in 286ms
+2026-12-16T10:25:00Z WARN cache miss for key 'cart:f4a987ee-fe7c-49ad-b72d-4e5ec7f7186c'
+2026-12-16T10:15:00Z INFO checkout completed order_58891 in 222ms
+2026-12-16T10:03:00Z INFO checkout completed order_43626 in 294ms
+2026-12-16T10:16:00Z INFO checkout completed order_41899 in 75ms
+2026-12-16T10:53:00Z WARN cache miss for key 'cart:496f482d-9e94-473e-b18d-dad3ade937c5'
+2026-12-16T10:07:00Z INFO checkout completed order_72309 in 254ms
+2026-12-16T10:12:00Z INFO checkout completed order_79569 in 168ms
+2026-12-16T10:55:00Z INFO checkout completed order_45032 in 109ms
+2026-12-16T10:22:00Z INFO checkout completed order_84693 in 61ms
+2026-12-16T10:59:00Z INFO checkout completed order_67007 in 218ms
+2026-12-16T10:34:00Z INFO checkout completed order_64938 in 236ms
+2026-12-16T11:09:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 30s
+2026-12-16T10:16:00Z INFO checkout completed order_24975 in 156ms
+2026-12-16T10:09:00Z INFO checkout completed order_96570 in 230ms
+2026-12-16T10:09:00Z WARN cache miss for key 'cart:c8941cc1-a900-48eb-aaac-ff5242a4a724'
+2026-12-16T10:55:00Z WARN cache miss for key 'cart:8fdbbd48-6957-4bb2-997d-40959acf3178'
+2026-12-16T10:05:00Z INFO checkout completed order_70527 in 133ms
+2026-12-16T10:30:00Z WARN payment provider retry 1 for order_48554
+2026-12-16T10:59:00Z INFO checkout completed order_54603 in 297ms
+2026-12-16T10:36:00Z INFO checkout completed order_92340 in 246ms
+2026-12-16T10:10:00Z INFO checkout completed order_77950 in 300ms
+2026-12-16T10:04:00Z INFO checkout completed order_43030 in 158ms
+2026-12-16T10:17:00Z WARN payment provider retry 3 for order_17746
+2026-12-16T10:25:00Z INFO checkout completed order_68394 in 242ms
+2026-12-16T10:45:00Z INFO checkout completed order_82473 in 42ms
+2026-12-16T10:27:00Z WARN cache miss for key 'cart:bac66cde-0857-4e5d-a260-2389e2e338ff'
+2026-12-16T10:49:00Z INFO checkout completed order_57200 in 135ms
+2026-12-16T10:18:00Z WARN payment provider retry 3 for order_80394
+2026-12-16T10:12:00Z INFO checkout completed order_28311 in 280ms
+2026-12-16T10:00:00Z INFO checkout completed order_98001 in 272ms
+2026-12-16T10:13:00Z WARN payment provider retry 3 for order_86722
+2026-12-16T10:54:00Z INFO checkout completed order_21643 in 143ms
+2026-12-16T10:16:00Z WARN payment provider retry 1 for order_94118
+2026-12-16T10:35:00Z INFO checkout completed order_53273 in 238ms
+2026-12-16T10:59:00Z INFO checkout completed order_70578 in 263ms
+2026-12-16T10:34:00Z WARN payment provider retry 2 for order_96222
+2026-12-16T10:19:00Z INFO checkout completed order_55011 in 54ms
+2026-12-16T10:50:00Z INFO checkout completed order_41901 in 84ms
+2026-12-16T10:45:00Z INFO checkout completed order_83475 in 118ms
+2026-12-16T10:01:00Z INFO checkout completed order_75083 in 87ms
+2026-12-16T10:25:00Z INFO checkout completed order_68311 in 144ms
+2026-12-16T10:33:00Z INFO checkout completed order_18080 in 123ms
+2026-12-16T10:57:00Z WARN cache miss for key 'cart:92fcbaa9-bbc7-4af8-880b-e65b4bd1d9c1'
+2026-12-16T10:31:00Z INFO checkout completed order_57217 in 182ms
+2026-12-16T11:56:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 12s
+2026-12-16T10:34:00Z INFO checkout completed order_15319 in 190ms
+2026-12-16T10:22:00Z INFO checkout completed order_65571 in 266ms
+2026-12-16T10:51:00Z INFO checkout completed order_99197 in 45ms
+2026-12-16T10:46:00Z WARN cache miss for key 'cart:4a457467-2293-46bf-a853-bfb3b99926e3'
+2026-12-16T10:55:00Z WARN payment provider retry 3 for order_41429
+2026-12-16T10:32:00Z INFO checkout completed order_93258 in 165ms
+2026-12-16T10:21:00Z INFO checkout completed order_79959 in 237ms
+2026-12-16T10:46:00Z INFO checkout completed order_89570 in 274ms
+2026-12-16T10:57:00Z INFO checkout completed order_43756 in 51ms
+2026-12-16T10:44:00Z INFO checkout completed order_15427 in 272ms
+2026-12-16T10:45:00Z WARN payment provider retry 3 for order_71546
+2026-12-16T10:22:00Z INFO checkout completed order_84574 in 111ms
+2026-12-16T10:46:00Z WARN payment provider retry 1 for order_18222
+2026-12-16T10:50:00Z INFO checkout completed order_15959 in 84ms
+2026-12-16T10:43:00Z INFO checkout completed order_97363 in 119ms
+2026-12-16T10:02:00Z INFO checkout completed order_17907 in 183ms
+2026-12-16T10:03:00Z INFO checkout completed order_81207 in 296ms
+2026-12-16T10:42:00Z INFO checkout completed order_52362 in 286ms
+2026-12-16T10:26:00Z INFO checkout completed order_82082 in 100ms
+2026-12-16T10:15:00Z INFO checkout completed order_36007 in 99ms
+2026-12-16T10:15:00Z INFO checkout completed order_12630 in 151ms
+2026-12-16T10:22:00Z INFO checkout completed order_38198 in 154ms
+2026-12-16T10:43:00Z INFO checkout completed order_75041 in 109ms
+2026-12-16T10:23:00Z INFO checkout completed order_31943 in 154ms
+2026-12-16T11:33:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 10s
+2026-12-16T10:35:00Z INFO checkout completed order_38125 in 117ms
+2026-12-16T10:06:00Z WARN payment provider retry 1 for order_57694
+2026-12-16T10:49:00Z INFO checkout completed order_55306 in 84ms
+2026-12-16T10:13:00Z INFO checkout completed order_39789 in 271ms
+2026-12-16T10:32:00Z INFO checkout completed order_56094 in 89ms
+2026-12-16T10:21:00Z WARN cache miss for key 'cart:1c4345d3-6e9b-4f7d-b76d-3c9d9f363ee7'
+2026-12-16T10:18:00Z INFO checkout completed order_84686 in 101ms
+2026-12-16T10:24:00Z INFO checkout completed order_34131 in 239ms
+2026-12-16T10:52:00Z INFO checkout completed order_72594 in 56ms
+2026-12-16T10:17:00Z INFO checkout completed order_39776 in 193ms
+2026-12-16T10:49:00Z WARN payment provider retry 3 for order_60351
+2026-12-16T10:57:00Z INFO checkout completed order_16625 in 150ms
+2026-12-16T10:43:00Z INFO checkout completed order_94701 in 266ms
+2026-12-16T10:56:00Z WARN payment provider retry 3 for order_90960
+2026-12-16T10:59:00Z WARN cache miss for key 'cart:482e6e9a-dfdb-4572-a7ed-bca10fc6480c'
+2026-12-16T10:48:00Z INFO checkout completed order_20022 in 180ms
+2026-12-16T10:19:00Z INFO checkout completed order_77172 in 117ms
+2026-12-16T11:38:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 30s
+2026-12-16T10:07:00Z INFO checkout completed order_36735 in 270ms
+2026-12-16T10:41:00Z INFO checkout completed order_78720 in 77ms
+2026-12-16T10:29:00Z WARN payment provider retry 1 for order_54784
+2026-12-16T10:31:00Z WARN cache miss for key 'cart:0fa88453-e002-4fc3-9636-13464b116cab'
+2026-12-16T10:29:00Z INFO checkout completed order_22482 in 143ms
+2026-12-16T10:55:00Z INFO checkout completed order_94778 in 113ms
+2026-12-16T10:22:00Z INFO checkout completed order_63954 in 87ms
+2026-12-16T10:13:00Z WARN cache miss for key 'cart:82452dce-359d-4968-a597-0f4feeda1ad7'
+2026-12-16T10:45:00Z INFO checkout completed order_33228 in 47ms
+2026-12-16T10:33:00Z INFO checkout completed order_79420 in 180ms
+2026-12-16T10:55:00Z WARN payment provider retry 1 for order_58673
+2026-12-16T10:17:00Z INFO checkout completed order_61845 in 188ms
+2026-12-16T10:15:00Z INFO checkout completed order_44787 in 264ms
+2026-12-16T10:52:00Z INFO checkout completed order_53264 in 205ms
+2026-12-16T10:49:00Z WARN cache miss for key 'cart:eb6f5145-5a38-44d7-b8b8-cb66aa21f5b8'
+2026-12-16T10:32:00Z INFO checkout completed order_33014 in 96ms
+2026-12-16T10:27:00Z INFO checkout completed order_60570 in 193ms
+2026-12-16T11:06:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 10s
+2026-12-16T10:40:00Z INFO checkout completed order_55118 in 239ms
+2026-12-16T10:19:00Z INFO checkout completed order_78224 in 127ms
+2026-12-16T10:18:00Z INFO checkout completed order_58219 in 135ms
+2026-12-16T10:02:00Z WARN cache miss for key 'cart:0b6c5f2e-a1d1-4582-93b3-00ee569f5989'
+2026-12-16T10:42:00Z WARN cache miss for key 'cart:6f7d992e-34ca-430f-9b46-fa067af78574'
+2026-12-16T10:33:00Z INFO checkout completed order_40051 in 90ms
+2026-12-16T10:45:00Z INFO checkout completed order_53986 in 287ms
+2026-12-16T10:09:00Z INFO checkout completed order_46556 in 280ms
+2026-12-16T11:47:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 25s
+2026-12-16T10:44:00Z INFO checkout completed order_68558 in 50ms
+2026-12-16T10:01:00Z WARN payment provider retry 1 for order_46478
+2026-12-16T10:40:00Z INFO checkout completed order_81502 in 296ms
+2026-12-16T10:03:00Z INFO checkout completed order_64412 in 208ms
+2026-12-16T10:55:00Z WARN cache miss for key 'cart:708f255e-c3ab-4fb8-8231-b07157f9d780'
+2026-12-16T10:17:00Z INFO checkout completed order_89811 in 152ms
+2026-12-16T10:14:00Z INFO checkout completed order_56439 in 144ms
+2026-12-16T11:47:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 12s
+2026-12-16T10:26:00Z INFO checkout completed order_59226 in 154ms
+2026-12-16T10:00:00Z WARN cache miss for key 'cart:39952f69-d0fb-4c11-ab26-b62180485296'
+2026-12-16T10:40:00Z INFO checkout completed order_78869 in 126ms
+2026-12-16T10:52:00Z INFO checkout completed order_42210 in 77ms
+2026-12-16T10:11:00Z WARN cache miss for key 'cart:1d20d34d-7742-4dab-b61c-c8f96451a82a'
+2026-12-16T10:04:00Z INFO checkout completed order_97241 in 144ms
+2026-12-16T10:39:00Z WARN payment provider retry 1 for order_24664
+2026-12-16T10:18:00Z INFO checkout completed order_32032 in 76ms
+2026-12-16T10:30:00Z WARN payment provider retry 1 for order_24269
+2026-12-16T11:15:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 30s
+2026-12-16T10:20:00Z INFO checkout completed order_71317 in 165ms
+2026-12-16T10:53:00Z WARN cache miss for key 'cart:69ebb0e5-88fd-417c-8872-a31c5230e904'
+2026-12-16T10:54:00Z INFO checkout completed order_57921 in 250ms
+2026-12-16T10:43:00Z INFO checkout completed order_85870 in 205ms
+2026-12-16T10:22:00Z INFO checkout completed order_41086 in 263ms
+2026-12-16T10:32:00Z INFO checkout completed order_34655 in 251ms
+2026-12-16T10:37:00Z INFO checkout completed order_56332 in 279ms
+2026-12-16T10:36:00Z INFO checkout completed order_39839 in 294ms
+2026-12-16T10:49:00Z INFO checkout completed order_61809 in 114ms
+2026-12-16T10:40:00Z INFO checkout completed order_86119 in 146ms
+2026-12-16T10:04:00Z INFO checkout completed order_92431 in 154ms
+2026-12-16T10:03:00Z INFO checkout completed order_51483 in 73ms
+2026-12-16T10:03:00Z INFO checkout completed order_37198 in 231ms
+2026-12-16T10:11:00Z INFO checkout completed order_17886 in 94ms
+2026-12-16T10:25:00Z WARN cache miss for key 'cart:a476aef9-2845-45d8-a5c8-4a63064e73b8'
+2026-12-16T10:53:00Z INFO checkout completed order_66106 in 102ms
+2026-12-16T10:12:00Z INFO checkout completed order_93428 in 199ms
+2026-12-16T10:35:00Z INFO checkout completed order_68105 in 279ms
+2026-12-16T10:05:00Z INFO checkout completed order_97017 in 151ms
+2026-12-16T10:48:00Z WARN payment provider retry 1 for order_20020
+2026-12-16T10:13:00Z WARN payment provider retry 3 for order_37391
+2026-12-16T10:04:00Z INFO checkout completed order_83661 in 225ms
+2026-12-16T10:45:00Z INFO checkout completed order_98790 in 60ms
+2026-12-16T10:04:00Z INFO checkout completed order_33892 in 240ms
+2026-12-16T10:22:00Z INFO checkout completed order_96901 in 194ms
+2026-12-16T10:09:00Z INFO checkout completed order_41229 in 221ms
+2026-12-16T10:04:00Z INFO checkout completed order_77407 in 209ms
+2026-12-16T10:42:00Z WARN cache miss for key 'cart:447d83b4-72b6-4771-b9a7-25fa53ae7b86'
+2026-12-16T10:12:00Z INFO checkout completed order_41684 in 69ms
+2026-12-16T10:03:00Z INFO checkout completed order_32026 in 223ms
+2026-12-16T10:32:00Z INFO checkout completed order_17117 in 145ms
+2026-12-16T10:17:00Z INFO checkout completed order_92404 in 90ms
+2026-12-16T10:25:00Z INFO checkout completed order_89832 in 81ms
+2026-12-16T10:25:00Z WARN cache miss for key 'cart:cbef64e3-8a8a-4397-b3de-6e60b3ff2200'
+2026-12-16T10:11:00Z INFO checkout completed order_32272 in 223ms
+2026-12-16T10:24:00Z INFO checkout completed order_70849 in 223ms
+2026-12-16T10:48:00Z INFO checkout completed order_32117 in 277ms
+2026-12-16T10:53:00Z INFO checkout completed order_37043 in 98ms
+2026-12-16T10:51:00Z INFO checkout completed order_67161 in 171ms
+2026-12-16T10:22:00Z INFO checkout completed order_82186 in 247ms
+2026-12-16T10:42:00Z INFO checkout completed order_87970 in 258ms
+2026-12-16T10:23:00Z WARN payment provider retry 1 for order_77799
+2026-12-16T11:40:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 23s
+2026-12-16T10:18:00Z WARN cache miss for key 'cart:2760bee6-adf9-470a-8159-16c786040b1c'
+2026-12-16T11:06:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 11s
+2026-12-16T10:10:00Z INFO checkout completed order_86938 in 128ms
+2026-12-16T10:31:00Z INFO checkout completed order_27800 in 259ms
+2026-12-16T10:56:00Z INFO checkout completed order_37501 in 224ms
+2026-12-16T10:28:00Z WARN payment provider retry 1 for order_35786
+2026-12-16T10:34:00Z INFO checkout completed order_45220 in 267ms
+2026-12-16T10:12:00Z INFO checkout completed order_47156 in 246ms
+2026-12-16T10:56:00Z INFO checkout completed order_24463 in 101ms
+2026-12-16T10:53:00Z INFO checkout completed order_86201 in 265ms
+2026-12-16T10:14:00Z INFO checkout completed order_91091 in 172ms
+2026-12-16T10:42:00Z INFO checkout completed order_70631 in 167ms
+2026-12-16T10:41:00Z INFO checkout completed order_21051 in 234ms
+2026-12-16T10:01:00Z INFO checkout completed order_51535 in 200ms
+2026-12-16T10:21:00Z INFO checkout completed order_98985 in 245ms
+2026-12-16T10:40:00Z WARN payment provider retry 2 for order_53389
+2026-12-16T10:55:00Z INFO checkout completed order_75396 in 149ms
+2026-12-16T10:34:00Z INFO checkout completed order_91263 in 263ms
+2026-12-16T10:02:00Z INFO checkout completed order_30990 in 268ms
+2026-12-16T10:36:00Z INFO checkout completed order_30542 in 284ms
+2026-12-16T10:21:00Z INFO checkout completed order_39703 in 50ms
+2026-12-16T10:19:00Z INFO checkout completed order_36477 in 107ms
+2026-12-16T10:40:00Z INFO checkout completed order_72696 in 129ms
+2026-12-16T10:25:00Z WARN cache miss for key 'cart:fd19daf5-7836-4abe-80e5-ed1187610c26'
+2026-12-16T10:49:00Z INFO checkout completed order_74796 in 244ms
+2026-12-16T10:39:00Z INFO checkout completed order_14268 in 189ms
+2026-12-16T10:25:00Z INFO checkout completed order_95004 in 118ms
+2026-12-16T10:28:00Z WARN payment provider retry 3 for order_82733
+2026-12-16T10:57:00Z INFO checkout completed order_64076 in 52ms
+2026-12-16T10:19:00Z INFO checkout completed order_54761 in 225ms
+2026-12-16T10:06:00Z INFO checkout completed order_50678 in 207ms
+2026-12-16T10:44:00Z INFO checkout completed order_63788 in 177ms
+2026-12-16T10:02:00Z INFO checkout completed order_77287 in 89ms
+2026-12-16T10:06:00Z INFO checkout completed order_82295 in 97ms
+2026-12-16T10:02:00Z INFO checkout completed order_52624 in 287ms
+2026-12-16T10:52:00Z WARN cache miss for key 'cart:b6bd3912-b743-467f-976c-9ce04e1647f6'
+2026-12-16T10:00:00Z WARN payment provider retry 1 for order_70779
+2026-12-16T10:48:00Z INFO checkout completed order_32449 in 118ms
+2026-12-16T10:31:00Z INFO checkout completed order_78885 in 208ms
+2026-12-16T10:10:00Z INFO checkout completed order_22248 in 49ms
+2026-12-16T10:03:00Z INFO checkout completed order_63493 in 225ms
+2026-12-16T10:52:00Z INFO checkout completed order_49332 in 184ms
+2026-12-16T10:56:00Z INFO checkout completed order_76421 in 136ms
+2026-12-16T10:25:00Z INFO checkout completed order_57545 in 242ms
+2026-12-16T10:26:00Z INFO checkout completed order_46609 in 96ms
+2026-12-16T10:26:00Z INFO checkout completed order_85758 in 220ms
+2026-12-16T10:21:00Z INFO checkout completed order_92496 in 100ms
+2026-12-16T10:46:00Z INFO checkout completed order_84959 in 214ms
+2026-12-16T10:42:00Z INFO checkout completed order_80539 in 163ms
+2026-12-16T11:38:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 17s
+2026-12-16T10:34:00Z INFO checkout completed order_46980 in 209ms
+2026-12-16T10:15:00Z INFO checkout completed order_69581 in 168ms
+2026-12-16T10:33:00Z INFO checkout completed order_47797 in 102ms
+2026-12-16T10:59:00Z INFO checkout completed order_67448 in 246ms
+2026-12-16T10:49:00Z INFO checkout completed order_70279 in 100ms
+2026-12-16T10:44:00Z INFO checkout completed order_63925 in 45ms
+2026-12-16T10:18:00Z INFO checkout completed order_56218 in 189ms
+2026-12-16T10:51:00Z INFO checkout completed order_19099 in 272ms
+2026-12-16T10:53:00Z INFO checkout completed order_44625 in 55ms
+2026-12-16T10:48:00Z INFO checkout completed order_68394 in 234ms
+2026-12-16T10:45:00Z INFO checkout completed order_41681 in 43ms
+2026-12-16T10:08:00Z INFO checkout completed order_10926 in 178ms
+2026-12-16T10:07:00Z INFO checkout completed order_79459 in 221ms
+2026-12-16T10:34:00Z WARN payment provider retry 2 for order_83105
+2026-12-16T10:41:00Z INFO checkout completed order_82023 in 272ms
+2026-12-16T10:33:00Z INFO checkout completed order_87265 in 284ms
+2026-12-16T10:42:00Z INFO checkout completed order_12023 in 73ms
+2026-12-16T10:08:00Z INFO checkout completed order_26094 in 86ms
+2026-12-16T10:25:00Z INFO checkout completed order_65307 in 202ms
+2026-12-16T10:53:00Z WARN cache miss for key 'cart:0488026b-5f03-48db-9d98-38ed3e55a0b3'
+2026-12-16T10:02:00Z INFO checkout completed order_27672 in 298ms
+2026-12-16T11:20:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 8s
+2026-12-16T10:56:00Z INFO checkout completed order_73489 in 51ms
+2026-12-16T10:29:00Z INFO checkout completed order_99910 in 240ms
+2026-12-16T10:02:00Z INFO checkout completed order_11417 in 279ms
+2026-12-16T10:36:00Z WARN payment provider retry 3 for order_51376
+2026-12-16T10:49:00Z INFO checkout completed order_93560 in 160ms
+2026-12-16T10:11:00Z INFO checkout completed order_66848 in 103ms
+2026-12-16T10:46:00Z INFO checkout completed order_93087 in 100ms
+2026-12-16T10:25:00Z INFO checkout completed order_74391 in 109ms
+2026-12-16T10:02:00Z INFO checkout completed order_90050 in 257ms
+2026-12-16T11:48:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 8s
+2026-12-16T10:56:00Z INFO checkout completed order_18532 in 265ms
+2026-12-16T10:40:00Z INFO checkout completed order_29114 in 113ms
+2026-12-16T10:32:00Z INFO checkout completed order_11246 in 158ms
+2026-12-16T10:26:00Z INFO checkout completed order_16566 in 114ms
+2026-12-16T10:12:00Z INFO checkout completed order_91940 in 65ms
+2026-12-16T10:28:00Z INFO checkout completed order_24653 in 270ms
+2026-12-16T10:31:00Z INFO checkout completed order_21567 in 150ms
+2026-12-16T10:30:00Z INFO checkout completed order_94846 in 280ms
+2026-12-16T10:55:00Z WARN payment provider retry 2 for order_32147
+2026-12-16T10:37:00Z INFO checkout completed order_18693 in 113ms
+2026-12-16T10:17:00Z INFO checkout completed order_38795 in 264ms
+2026-12-16T11:40:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 28s
+2026-12-16T10:40:00Z INFO checkout completed order_52322 in 54ms
+2026-12-16T10:00:00Z INFO checkout completed order_72878 in 59ms
+2026-12-16T10:09:00Z INFO checkout completed order_39818 in 123ms
+2026-12-16T10:47:00Z WARN cache miss for key 'cart:f062e9d3-56c7-4ab1-be3b-1e8ab3df31df'
+2026-12-16T10:02:00Z INFO checkout completed order_46586 in 52ms
+2026-12-16T11:16:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 6s
+2026-12-16T10:35:00Z INFO checkout completed order_86122 in 253ms
+2026-12-16T10:28:00Z INFO checkout completed order_44910 in 191ms
+2026-12-16T10:26:00Z WARN cache miss for key 'cart:34f54758-a566-4d13-ad27-94fe83d1a014'
+2026-12-16T11:04:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 27s
+2026-12-16T10:53:00Z INFO checkout completed order_73506 in 203ms
+2026-12-16T10:24:00Z INFO checkout completed order_23474 in 226ms
+2026-12-16T10:11:00Z INFO checkout completed order_67937 in 248ms
+2026-12-16T10:57:00Z WARN payment provider retry 2 for order_60149
+2026-12-16T10:59:00Z INFO checkout completed order_43379 in 233ms
+2026-12-16T10:44:00Z INFO checkout completed order_47924 in 46ms
+2026-12-16T10:47:00Z INFO checkout completed order_77264 in 81ms
+2026-12-16T10:09:00Z INFO checkout completed order_47127 in 76ms
+2026-12-16T10:52:00Z INFO checkout completed order_43504 in 102ms
+2026-12-16T10:15:00Z INFO checkout completed order_89669 in 296ms
+2026-12-16T10:35:00Z INFO checkout completed order_46472 in 225ms
+2026-12-16T10:09:00Z INFO checkout completed order_96052 in 193ms
+2026-12-16T10:17:00Z WARN cache miss for key 'cart:658e1bba-6b07-4494-a24b-ac8fd5b65980'
+2026-12-16T10:31:00Z INFO checkout completed order_57673 in 49ms
+2026-12-16T10:47:00Z INFO checkout completed order_53479 in 175ms
+2026-12-16T10:54:00Z INFO checkout completed order_85851 in 106ms
+2026-12-16T10:11:00Z INFO checkout completed order_17529 in 252ms
+2026-12-16T10:31:00Z INFO checkout completed order_34811 in 62ms
+2026-12-16T10:35:00Z INFO checkout completed order_97557 in 201ms
+2026-12-16T10:22:00Z INFO checkout completed order_88924 in 224ms
+2026-12-16T10:06:00Z INFO checkout completed order_23963 in 162ms
+2026-12-16T10:56:00Z INFO checkout completed order_74952 in 74ms
+2026-12-16T10:21:00Z INFO checkout completed order_30433 in 163ms
+2026-12-16T10:00:00Z INFO checkout completed order_99152 in 106ms
+2026-12-16T10:26:00Z INFO checkout completed order_23547 in 42ms
+2026-12-16T10:34:00Z INFO checkout completed order_46001 in 174ms
+2026-12-16T10:06:00Z INFO checkout completed order_13805 in 91ms
+2026-12-16T10:27:00Z WARN payment provider retry 2 for order_18264
+2026-12-16T10:38:00Z WARN payment provider retry 1 for order_15191
+2026-12-16T10:59:00Z INFO checkout completed order_56357 in 200ms
+2026-12-16T10:38:00Z WARN payment provider retry 1 for order_39342
+2026-12-16T10:08:00Z WARN cache miss for key 'cart:e5fdc5b5-8072-46fa-859a-2f3ca31aeeb8'
+2026-12-16T10:05:00Z INFO checkout completed order_95320 in 218ms
+2026-12-16T10:37:00Z WARN payment provider retry 1 for order_62447
+2026-12-16T10:51:00Z WARN payment provider retry 3 for order_45134
+2026-12-16T10:05:00Z INFO checkout completed order_39677 in 187ms
+2026-12-16T10:08:00Z WARN cache miss for key 'cart:4d0ad3b9-c7c5-447f-b8f5-58cc28748878'
+2026-12-16T10:36:00Z WARN cache miss for key 'cart:87954cde-7661-45c4-8d6b-e1086eeed355'
+2026-12-16T10:46:00Z INFO checkout completed order_77030 in 125ms
+2026-12-16T10:33:00Z WARN payment provider retry 3 for order_42930
+2026-12-16T10:15:00Z WARN cache miss for key 'cart:8d3eaed3-a3c4-4c4f-9c67-82b69b0214da'
+2026-12-16T10:35:00Z INFO checkout completed order_41017 in 292ms
+2026-12-16T10:21:00Z WARN payment provider retry 3 for order_83345
+2026-12-16T10:00:00Z INFO checkout completed order_57093 in 86ms
+2026-12-16T10:50:00Z INFO checkout completed order_21997 in 65ms
+2026-12-16T10:45:00Z INFO checkout completed order_25022 in 92ms
+2026-12-16T10:07:00Z INFO checkout completed order_12746 in 289ms
+2026-12-16T10:55:00Z INFO checkout completed order_49708 in 85ms
+2026-12-16T10:25:00Z INFO checkout completed order_41051 in 64ms
+2026-12-16T10:44:00Z INFO checkout completed order_50490 in 269ms
+2026-12-16T10:44:00Z WARN payment provider retry 2 for order_89415
+2026-12-16T10:41:00Z INFO checkout completed order_57513 in 117ms
+2026-12-16T10:24:00Z INFO checkout completed order_69281 in 274ms
+2026-12-16T10:25:00Z WARN payment provider retry 3 for order_98197
+2026-12-16T10:52:00Z INFO checkout completed order_71278 in 260ms
+2026-12-16T10:06:00Z INFO checkout completed order_87696 in 276ms
+2026-12-16T10:33:00Z INFO checkout completed order_11187 in 40ms
+2026-12-16T10:31:00Z INFO checkout completed order_38941 in 190ms
+2026-12-16T10:43:00Z INFO checkout completed order_68634 in 83ms
+2026-12-16T10:22:00Z INFO checkout completed order_18404 in 241ms
+2026-12-16T10:34:00Z INFO checkout completed order_32446 in 138ms
+2026-12-16T10:15:00Z INFO checkout completed order_70215 in 63ms
+2026-12-16T10:58:00Z WARN payment provider retry 1 for order_52384
+2026-12-16T10:53:00Z INFO checkout completed order_28906 in 168ms
+2026-12-16T10:50:00Z WARN cache miss for key 'cart:8925504f-6dea-4934-8c64-05e6e4ff2836'
+2026-12-16T10:15:00Z INFO checkout completed order_35954 in 274ms
+2026-12-16T10:17:00Z INFO checkout completed order_79117 in 86ms
+2026-12-16T10:16:00Z INFO checkout completed order_72033 in 218ms
+2026-12-16T10:44:00Z INFO checkout completed order_79486 in 87ms
+2026-12-16T10:28:00Z INFO checkout completed order_96800 in 85ms
+2026-12-16T10:47:00Z INFO checkout completed order_56177 in 91ms
+2026-12-16T10:32:00Z INFO checkout completed order_68331 in 108ms
+2026-12-16T10:11:00Z INFO checkout completed order_81618 in 123ms
+2026-12-16T10:23:00Z INFO checkout completed order_73010 in 110ms
+2026-12-16T10:07:00Z INFO checkout completed order_30063 in 294ms
+2026-12-16T10:44:00Z INFO checkout completed order_49239 in 108ms
+2026-12-16T10:54:00Z INFO checkout completed order_86049 in 230ms
+2026-12-16T10:52:00Z INFO checkout completed order_88156 in 294ms
+2026-12-16T10:54:00Z INFO checkout completed order_34752 in 153ms
+2026-12-16T10:21:00Z WARN cache miss for key 'cart:99b45e91-5a6d-49a5-b82f-fe424aca5780'
+2026-12-16T10:04:00Z WARN cache miss for key 'cart:bb6831fa-44c9-4e81-99d1-836d9ee00a69'
+2026-12-16T10:34:00Z INFO checkout completed order_18865 in 249ms
+2026-12-16T10:02:00Z INFO checkout completed order_87951 in 219ms
+2026-12-16T10:18:00Z INFO checkout completed order_36286 in 147ms
+2026-12-16T11:15:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 12s
+2026-12-16T10:51:00Z INFO checkout completed order_18141 in 46ms
+2026-12-16T10:04:00Z INFO checkout completed order_32352 in 291ms
+2026-12-16T10:20:00Z INFO checkout completed order_65785 in 182ms
+2026-12-16T11:04:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 27s
+2026-12-16T10:49:00Z INFO checkout completed order_92317 in 107ms
+2026-12-16T10:43:00Z WARN payment provider retry 3 for order_20311
+2026-12-16T10:29:00Z INFO checkout completed order_14705 in 57ms
+2026-12-16T10:40:00Z INFO checkout completed order_41685 in 189ms
+2026-12-16T10:57:00Z INFO checkout completed order_11401 in 53ms
+2026-12-16T10:24:00Z INFO checkout completed order_34188 in 222ms
+2026-12-16T10:19:00Z INFO checkout completed order_35836 in 96ms
+2026-12-16T10:17:00Z INFO checkout completed order_80252 in 100ms
+2026-12-16T10:43:00Z INFO checkout completed order_62058 in 86ms
+2026-12-16T10:25:00Z INFO checkout completed order_96981 in 242ms
+2026-12-16T10:44:00Z INFO checkout completed order_83285 in 173ms
+2026-12-16T10:32:00Z INFO checkout completed order_63510 in 121ms
+2026-12-16T10:34:00Z INFO checkout completed order_49850 in 114ms
+2026-12-16T10:29:00Z INFO checkout completed order_82892 in 66ms
+2026-12-16T10:41:00Z WARN payment provider retry 2 for order_47681
+2026-12-16T10:15:00Z INFO checkout completed order_53195 in 226ms
+2026-12-16T10:35:00Z INFO checkout completed order_61744 in 255ms
+2026-12-16T10:03:00Z INFO checkout completed order_15407 in 94ms
+2026-12-16T10:54:00Z WARN cache miss for key 'cart:0b365aea-451b-4450-a259-e69c8d9fb955'
+2026-12-16T10:28:00Z WARN payment provider retry 2 for order_84980
+2026-12-16T10:33:00Z INFO checkout completed order_21779 in 223ms
+2026-12-16T10:22:00Z INFO checkout completed order_66134 in 74ms
+2026-12-16T10:09:00Z INFO checkout completed order_37588 in 113ms
+2026-12-16T10:28:00Z INFO checkout completed order_11153 in 130ms
+2026-12-16T11:58:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 18s
+2026-12-16T10:24:00Z INFO checkout completed order_34451 in 43ms
+2026-12-16T10:18:00Z WARN cache miss for key 'cart:e238ac5b-34f9-4e23-94e9-45eca0948007'
+2026-12-16T10:33:00Z INFO checkout completed order_98676 in 70ms
+2026-12-16T10:56:00Z INFO checkout completed order_53996 in 56ms
+2026-12-16T10:35:00Z INFO checkout completed order_65657 in 126ms
+2026-12-16T10:20:00Z INFO checkout completed order_59972 in 225ms
+2026-12-16T10:09:00Z WARN cache miss for key 'cart:23f4ca85-bb39-4116-81bf-e19fd23b512b'
+2026-12-16T10:05:00Z INFO checkout completed order_53454 in 42ms
+2026-12-16T10:23:00Z INFO checkout completed order_79465 in 163ms
+2026-12-16T10:17:00Z INFO checkout completed order_32205 in 56ms
+2026-12-16T10:22:00Z WARN payment provider retry 2 for order_23796
+2026-12-16T10:36:00Z INFO checkout completed order_99827 in 65ms
+2026-12-16T10:56:00Z WARN payment provider retry 1 for order_22852
+2026-12-16T10:35:00Z WARN payment provider retry 3 for order_48827
+2026-12-16T10:11:00Z INFO checkout completed order_36584 in 97ms
+2026-12-16T10:34:00Z INFO checkout completed order_45443 in 237ms
+2026-12-16T10:14:00Z INFO checkout completed order_83950 in 232ms
+2026-12-16T10:07:00Z WARN cache miss for key 'cart:2414d445-f246-488c-b260-07d31f00bc34'
+2026-12-16T10:25:00Z WARN payment provider retry 1 for order_47038
+2026-12-16T10:09:00Z INFO checkout completed order_37119 in 91ms
+2026-12-16T10:49:00Z WARN payment provider retry 1 for order_36733
+2026-12-16T10:32:00Z INFO checkout completed order_58140 in 164ms
+2026-12-16T10:19:00Z INFO checkout completed order_43821 in 206ms
+2026-12-16T10:20:00Z INFO checkout completed order_40176 in 228ms
+2026-12-16T10:46:00Z INFO checkout completed order_63104 in 232ms
+2026-12-16T10:52:00Z INFO checkout completed order_57945 in 162ms
+2026-12-16T10:57:00Z INFO checkout completed order_15630 in 64ms
+2026-12-16T10:04:00Z WARN cache miss for key 'cart:7756880b-01e6-4867-bba7-bd2c341eef59'
+2026-12-16T10:28:00Z INFO checkout completed order_11360 in 74ms
+2026-12-16T10:11:00Z INFO checkout completed order_93955 in 62ms
+2026-12-16T11:36:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 30s
+2026-12-16T10:58:00Z INFO checkout completed order_19048 in 72ms
+2026-12-16T10:59:00Z INFO checkout completed order_91075 in 138ms
+2026-12-16T10:41:00Z INFO checkout completed order_48655 in 215ms
+2026-12-16T10:06:00Z INFO checkout completed order_17033 in 290ms
+2026-12-16T10:52:00Z INFO checkout completed order_16333 in 217ms
+2026-12-16T10:09:00Z INFO checkout completed order_59904 in 60ms
+2026-12-16T10:21:00Z WARN cache miss for key 'cart:e1795c13-4df3-4766-beba-54316e116868'
+2026-12-16T10:43:00Z INFO checkout completed order_50890 in 67ms
+2026-12-16T11:02:00Z ERROR db pool exhausted: 50 of 50 connections busy, waited 19s
+2026-12-16T10:00:00Z INFO checkout completed order_55127 in 139ms
+2026-12-16T10:19:00Z INFO checkout completed order_75352 in 150ms
+2026-12-16T10:34:00Z INFO checkout completed order_92014 in 119ms
+2026-12-16T10:33:00Z INFO checkout completed order_70355 in 259ms
+2026-12-16T10:34:00Z INFO checkout completed order_85065 in 97ms
+2026-12-16T10:23:00Z INFO checkout completed order_61638 in 203ms
+2026-12-16T10:27:00Z INFO checkout completed order_85423 in 233ms
+2026-12-16T10:29:00Z INFO checkout completed order_85721 in 40ms
+2026-12-16T10:51:00Z INFO checkout completed order_59955 in 169ms
+2026-12-16T10:55:00Z INFO checkout completed order_17179 in 253ms
+2026-12-16T10:19:00Z INFO checkout completed order_64837 in 169ms
+2026-12-16T10:26:00Z INFO checkout completed order_39329 in 171ms
+2026-12-16T10:37:00Z WARN payment provider retry 1 for order_36201
+2026-12-16T10:13:00Z INFO checkout completed order_35978 in 152ms
+2026-12-16T10:47:00Z INFO checkout completed order_87803 in 99ms
+2026-12-16T10:12:00Z INFO checkout completed order_96867 in 95ms
+2026-12-16T10:27:00Z INFO checkout completed order_61546 in 96ms
+2026-12-16T10:29:00Z INFO checkout completed order_37799 in 205ms
+2026-12-16T10:14:00Z WARN cache miss for key 'cart:57da3f7c-09df-4849-bb8e-1c0441cb0dc0'
+2026-12-16T10:08:00Z INFO checkout completed order_88777 in 64ms
+2026-12-16T10:09:00Z WARN payment provider retry 1 for order_75270
+2026-12-16T10:50:00Z WARN cache miss for key 'cart:c20b8411-021d-41d8-8318-0a3861e7efd6'
+2026-12-16T10:13:00Z INFO checkout completed order_82777 in 133ms
+2026-12-16T10:25:00Z INFO checkout completed order_89925 in 212ms
+2026-12-16T10:26:00Z INFO checkout completed order_72076 in 130ms
+2026-12-16T10:14:00Z INFO checkout completed order_41923 in 71ms
+2026-12-16T10:35:00Z INFO checkout completed order_77353 in 232ms
+2026-12-16T10:58:00Z INFO checkout completed order_95799 in 295ms
+2026-12-16T10:55:00Z INFO checkout completed order_75787 in 90ms
